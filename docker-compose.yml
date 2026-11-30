@@ -9,7 +9,7 @@ x-nginx:
 
 services:
   app:
-    image: ghcr.io/mahn-ke/gdqreminder-by-vincent:latest@sha256:daf70711c6fc0450647c1f3b77b01b21f6de9c769ae02ed3a2cf42c4a8da8c4b
+    image: ghcr.io/mahn-ke/gdqreminder-by-vincent:latest@sha256:9c7d33f5a2fe912b5e76e483c661262aaf44bde96b486074f8ce0f8cd5fccaae
     restart: on-failure:5
     command:
       - --refreshIntervalInMS=60000
