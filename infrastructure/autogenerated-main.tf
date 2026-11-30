@@ -24,7 +24,7 @@ terraform {
     }
     uptimekuma = {
       source  = "breml/uptimekuma"
-      version = "~> 0.5"
+      version = "~> 0.6"
     }
     random = {
       source  = "hashicorp/random"
