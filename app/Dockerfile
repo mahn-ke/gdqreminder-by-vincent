@@ -1,9 +1,9 @@
-FROM node:26-alpine AS test
+FROM node:24.24.0-alpine AS test
 WORKDIR /app
 COPY . /app
 RUN npm ci && npm test
 
-FROM node:26-alpine
+FROM node:24.24.0-alpine
 WORKDIR /app
 COPY . /app
 RUN apk add --no-cache curl \
