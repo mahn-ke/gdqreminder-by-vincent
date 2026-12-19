@@ -24,7 +24,7 @@ services:
       - SEQ_API_KEY=${SEQ_API_KEY}
 
   nginx:
-    image: ghcr.io/mahn-ke/gdqreminder-by-vincent/nginx:latest
+    image: ghcr.io/mahn-ke/gdqreminder-by-vincent/nginx:latest@sha256:ef4057a89e10163ce2bf8d949dbcb2bbd37a68a31563855d1f2ee5fc740aff49
     restart: on-failure:5
     ports:
       - "3018:80"
