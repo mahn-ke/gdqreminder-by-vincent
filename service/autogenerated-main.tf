@@ -12,7 +12,7 @@ terraform {
     }
     keycloak = {
       source  = "keycloak/keycloak"
-      version = "5.11.0"
+      version = "5.12.0"
     }
     github = {
       source  = "integrations/github"
@@ -24,7 +24,7 @@ terraform {
     }
     uptimekuma = {
       source  = "breml/uptimekuma"
-      version = "~> 0.7"
+      version = "~> 0.8"
     }
   }
 }
